@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsidian-anki-exporter"
+version = "0.1.0"
+description = "Export Obsidian notes to a single Anki TSV via Gemini Gem browser automation."
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.45.0",
+    "tomli>=2.0.1; python_version < '3.11'",
+]
+
+[project.scripts]
+obsidian-anki-exporter = "obsidian_anki_exporter.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

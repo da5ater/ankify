@@ -1,0 +1,4 @@
+// ❌ This will throw a TypeError
+Object.defineProperty(obj, 'key', {
+  value: 'hello',
+  get()
