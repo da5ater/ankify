@@ -7,7 +7,8 @@
 ### 1. Prerequisites
 - **Python 3.10+** installed on your system.
 - A **Google Gemini** account (free).
-- A custom [Gemini Gem](https://gemini.google.com/gems) configured with your preferred Anki card prompting style.
+- A **[Custom Gemini Gem](docs/GEM_SETUP.md)** configured as the "Anki Compiler".  
+  *(See the [setup guide](docs/GEM_SETUP.md) for the required Instructions and Knowledge Bank files)*.
 
 ### 2. Installation
 Clone the repository and run the setup script:
