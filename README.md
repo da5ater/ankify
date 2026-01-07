@@ -42,13 +42,18 @@ You will be asked to provide:
 The workflow involves two steps:
 
 **Step 1: Launch the Browser**
-Start the automation browser. This will open a Chrome window where you must ensure you are **logged in to Google**.
+Start the automation browser. 
+
+> [!IMPORTANT]
+> **Before running this command, you MUST close ALL existing instances of Chrome or Chromium (Shroom/Shroomium) on your system.** If any other browser windows are open, the automation will fail to connect.
+>
+> You must use **Chromium (Shroomium)** for this tool.
 
 ```bash
 obsidian-anki-exporter launch-browser
 ```
 
-> **Note:** Keep this terminal window open. The browser acts as the "server" for the exporter.
+> **Note:** Keep this terminal window open. The browser acts as the "server" for the exporter. Ensure you are **logged in to Google** in the window that opens.
 
 **Step 2: Export Notes**
 In a **new terminal window** (don't forget to `source .venv/bin/activate`), run the export command:

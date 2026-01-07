@@ -150,3 +150,8 @@ Once your Gem is saved:
 1.  Open the Gem in your browser.
 2.  Copy the URL (e.g., `https://gemini.google.com/app/12345abcdef`).
 3.  Use this URL when configuring **Ankify**.
+
+---
+
+> [!CAUTION]
+> **Browser Conflict Warning**: When running the exporter, ensure all other instances of Chrome/Chromium (Shroom/Shroomium) are closed. The tool requires exclusive access to the remote debugging port.
